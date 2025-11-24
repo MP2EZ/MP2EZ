@@ -1,16 +1,16 @@
-## Hi there 👋
+# Max Pengilly
 
-<!--
-**MP2EZ/MP2EZ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product Manager building mental health software and AI-assisted development tools.
 
-Here are some ideas to get you started:
+## Being
+Mental health app grounded in Stoic philosophy. React Native, encrypted assessments, 
+crisis support. Making evidence-based mental health care more accessible.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Multi-Agent Systems for Claude Code
+Specialized agents handling clinical accuracy, philosophical coherence, and compliance 
+through coordinated workflows. Exploring how AI can improve software development in 
+high-stakes domains.
+
+**Stack:** React Native • TypeScript • Claude • MCP
+
+Serious work with occasional weird experiments.
