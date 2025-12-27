@@ -11,6 +11,6 @@ Specialized agents handling clinical accuracy, philosophical coherence, and comp
 through coordinated workflows. Exploring how AI can improve software development in 
 high-stakes domains.
 
-**Stack:** React Native • TypeScript • Claude • MCP
+**Stack:** React Native • TypeScript • Claude Code • MCP
 
 Serious work with occasional weird experiments.
